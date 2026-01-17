@@ -1,0 +1,2 @@
+# Requirements for SXWNL (寿星万年历)
+# No external dependencies required for core functionality
