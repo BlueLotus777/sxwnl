@@ -12,4 +12,4 @@ class Calendar:
         return month_data[day - 1]
 
 # 实例化一个快捷对象
-api = Calendar()
+calendar = Calendar()
